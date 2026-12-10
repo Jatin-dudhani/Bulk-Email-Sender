@@ -60,7 +60,7 @@
     "svgo": "^3.3.2",
     "http-proxy-middleware": "^2.0.7",
     "micromatch": "^4.0.8",
-    "cross-spawn": "^7.0.6",
+    "cross-spawn": "^7.1.2",
     "ws": "^8.18.0"
   }
 }
